@@ -1,0 +1,142 @@
+├── DeeptaVerma_PredictiveMaintenance/
+│   ├── deployment/
+│   │   ├── Dockerfile
+│   ├── src/
+│   │   ├── deployment.py
+│   ├── data/
+│   │   ├── engine_data.csv
+│   │   ├── test_engine.csv
+│   │   ├── train_engine.csv
+│   ├── artifacts/
+│   │   ├── model/
+│   │   │   ├── AdaBoost_best_model.pkl
+│   │   │   ├── GradientBoosting_best_model.joblib
+│   │   │   ├── GradientBoosting_best_model.pkl
+│   │   ├── reports/
+│   │   │   ├── model_comparison.csv
+│   │   ├── models/
+│   │   │   ├── GradientBoosting_best_model.pkl
+│   │   ├── logs/
+│   │   │   ├── classification_report.txt
+│   │   │   ├── experiment_log.csv
+│   │   │   ├── model_evaluation_summary.txt
+│   │   │   ├── model_summary.txt
+│   │   │   ├── model_training_summary.txt
+│   │   ├── metrics/
+│   │   │   ├── confusion_matrix.csv
+│   │   │   ├── model_results.csv
+│   │   ├── plots/
+│   │   │   ├── actual_vs_predicted.png
+│   │   │   ├── confusion_matrix.png
+│   │   │   ├── feature_importance_best_model.png
+│   │   │   ├── model_performance_comparison.png
+│   │   │   ├── roc_curve_best_model.png
+│   ├── .git/
+│   │   ├── COMMIT_EDITMSG
+│   │   ├── HEAD
+│   │   ├── config
+│   │   ├── description
+│   │   ├── index
+│   │   ├── packed-refs
+│   │   ├── branches/
+│   │   ├── refs/
+│   │   │   ├── tags/
+│   │   │   ├── heads/
+│   │   │   │   ├── main
+│   │   │   ├── remotes/
+│   │   │   │   ├── origin/
+│   │   │   │   │   ├── main
+│   │   ├── logs/
+│   │   │   ├── HEAD
+│   │   │   ├── refs/
+│   │   │   │   ├── heads/
+│   │   │   │   │   ├── main
+│   │   │   │   ├── remotes/
+│   │   │   │   │   ├── origin/
+│   │   │   │   │   │   ├── main
+│   │   ├── info/
+│   │   │   ├── exclude
+│   │   ├── hooks/
+│   │   │   ├── applypatch-msg.sample
+│   │   │   ├── commit-msg.sample
+│   │   │   ├── fsmonitor-watchman.sample
+│   │   │   ├── post-update.sample
+│   │   │   ├── pre-applypatch.sample
+│   │   │   ├── pre-commit.sample
+│   │   │   ├── pre-merge-commit.sample
+│   │   │   ├── pre-push.sample
+│   │   │   ├── pre-rebase.sample
+│   │   │   ├── pre-receive.sample
+│   │   │   ├── prepare-commit-msg.sample
+│   │   │   ├── push-to-checkout.sample
+│   │   │   ├── update.sample
+│   │   ├── objects/
+│   │   │   ├── f1/
+│   │   │   │   ├── 7a8ea33c519d38408ddee42f9eeb68ce1f7e99
+│   │   │   │   ├── d5d5c5cfbb734595fd1f622281457d3891c15a
+│   │   │   ├── 75/
+│   │   │   │   ├── 883617613826e546126d1387cf0372e3fdefe6
+│   │   │   ├── pack/
+│   │   │   ├── aa/
+│   │   │   │   ├── 92d4c3a9c294d8e3e1eee816b543163d2b50c7
+│   │   │   │   ├── c68035996562d064923996fdc1ebe28e4d93a5
+│   │   │   ├── b8/
+│   │   │   │   ├── a0f6e738cb68c323d850826c3d4ae855123255
+│   │   │   ├── 64/
+│   │   │   │   ├── 13b88e9e5870f43f703e3053bb9c565a1f6da2
+│   │   │   ├── 24/
+│   │   │   │   ├── d5f6f5d529a4cc27d1fa68be9c922ece4b0f72
+│   │   │   ├── 00/
+│   │   │   │   ├── 0169ef9f5352523ca5f3f9745a54062298b7b7
+│   │   │   ├── 90/
+│   │   │   │   ├── 7f447ffd34a4f35938e86c6cc489f2529484b1
+│   │   │   ├── 6e/
+│   │   │   │   ├── dbd4f29bece751a4c3170195e28183b063dcf7
+│   │   │   ├── b2/
+│   │   │   │   ├── 835b95f0dffd97c58f13d63a9071b610226022
+│   │   │   ├── b3/
+│   │   │   │   ├── 7c873a67489a6df91c84c4fb44fe57b565a29b
+│   │   │   ├── 0c/
+│   │   │   │   ├── 432e64b796fd0d27b1fc9107df0caa940840cf
+│   │   │   ├── 63/
+│   │   │   │   ├── b480d542677b1452bede25725b1232b6c3ca2c
+│   │   │   ├── c7/
+│   │   │   │   ├── b8d66b6b978fdc33128fb831b7b114c64af280
+│   │   │   ├── a6/
+│   │   │   │   ├── 579d34e5e6805b99fa762e6fe786941fcabd57
+│   │   │   ├── 29/
+│   │   │   │   ├── 67e171f3fdf9559290750ab6e3846bd752d7a1
+│   │   │   ├── info/
+│   │   │   ├── b0/
+│   │   │   │   ├── 828511e49c392d6f5b773bc750eb9a5d07199e
+│   │   │   ├── 53/
+│   │   │   │   ├── 04acbd565dbcec8fc967a87daca0fd172c67c7
+│   │   │   │   ├── 5042263f47f8f97593fb52e8199a984a6161ff
+│   │   │   ├── 84/
+│   │   │   │   ├── e5389c2d973fbf813d395a147e1b21604cebc3
+│   │   │   ├── 3e/
+│   │   │   │   ├── 1008c5a7bb521a390a323e8da335a50617e5bf
+│   │   │   ├── 86/
+│   │   │   │   ├── 262bd712b662b0db5c2ecbb3d6f6cf6b6873a2
+│   │   │   ├── 17/
+│   │   │   │   ├── c96e5936f46a9dd86a0eeda466c3865f2a1041
+│   │   │   ├── c6/
+│   │   │   │   ├── 06123204a5c3b5f6f5af8218e2787aab9137d4
+│   │   │   ├── d8/
+│   │   │   │   ├── b64cafded9da2c8e62b5fca3a1faac9199e883
+│   │   │   ├── b9/
+│   │   │   │   ├── 6241e2efc2bff3c6f3b7fb30d0d24c74617a67
+│   │   │   ├── f8/
+│   │   │   │   ├── 733eee8cd1a6e88bedec11c1fef90edc6c29af
+│   │   │   ├── 2e/
+│   │   │   │   ├── 7b20feae05240f9df0d7a2771630418125ebde
+│   │   │   ├── 6c/
+│   │   │   │   ├── 5700845b79bf13df6abcf6da53eeff1829d1f2
+│   │   │   ├── d5/
+│   │   │   │   ├── 99514488cddd5a85052e4df9af85f07137a0b7
+│   │   │   ├── 02/
+│   │   │   │   ├── 7848030749b77c768582f0d933219d42dca0cd
+│   │   │   ├── 73/
+│   │   │   │   ├── a9c9db5af72f34d1688a5dfb773ea242d50dfa
+│   │   │   ├── 5b/
+│   │   │   │   ├── 6c5a099e1d123f14379a689f18fdb5d711a980
