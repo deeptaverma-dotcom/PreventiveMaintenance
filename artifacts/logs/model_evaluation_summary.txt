@@ -1,0 +1,21 @@
+Predictive Maintenance Model Evaluation Summary
+=======================================================
+
+Best Model Evaluated: Gradient Boosting
+
+Classification Report:
+              precision    recall  f1-score   support
+
+      Normal       0.56      0.28      0.37      1459
+      Faulty       0.67      0.87      0.76      2448
+
+    accuracy                           0.65      3907
+   macro avg       0.62      0.58      0.57      3907
+weighted avg       0.63      0.65      0.61      3907
+
+
+Confusion Matrix:
+[[ 406 1053]
+ [ 313 2135]]
+
+ROC AUC: 0.6801
